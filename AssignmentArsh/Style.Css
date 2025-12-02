@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Subtle glowing shapes */
+.background-shapes .square {
+  width: 160px;
+  height: 160px;
+  background: #4e3dff;
+  position: absolute;
+  top: 40%;
+  left: 20%;
+  border-radius: 10px;
+  opacity: 1;        /* full visibility */
+  filter: none;      /* no blur */
+}
+
+.background-shapes .circle {
+  width: 200px;
+  height: 200px;
+  background: #00ddeb;
+  position: absolute;
+  top: 55%;
+  right: 20%;
+  border-radius: 50%;
+  opacity: 1;        /* full visibility */
+  filter: none;      /* no blur */
+}
+
+.clock-heading {
+  position: absolute;
+  top: 70px;
+
+  font-size: 45px;
+  font-weight: 600;
+  letter-spacing: 2px;
+
+  color: #cfcfcf;              /* soft white text */
+  text-shadow: 0px 0px 10px #00ddeb55;  /* subtle cyan glow */
+
+  user-select: none;
+}
+
+
+/* Clock box */
+.clock-container {
+  display: flex;
+  align-items: center;
+  padding: 30px 60px;
+  gap: 30px;
+  border-radius: 25px;
+
+  background: linear-gradient(90deg, #1c1c1c, #232323, #1d1d1d);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+}
+
+.time {
+  text-align: center;
+  color: #e6e6e6;
+}
+
+.time span {
+  font-size: 60px;
+  font-weight: 600;
+}
+
+.time p {
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+.colon {
+  color: #e6e6e6;
+  font-size: 50px;
+  font-weight: 500;
+  padding-bottom: 20px;
+}
+
+/* AM-PM styling */
+#ampm {
+  font-size: 22px;
+  color: #00ddeb;
+  font-weight: 500;
+  margin-left: 10px;
+  align-self: flex-start;
+  transform: translateY(-10px);
+}
